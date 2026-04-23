@@ -1,0 +1,4 @@
+org/example/Main.class
+org/example/pages/BasePage.class
+org/example/config/DriverConfig.class
+org/example/pages/MainPage.class
